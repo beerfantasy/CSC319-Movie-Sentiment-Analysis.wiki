@@ -1,4 +1,4 @@
-[๊UML class diagram](https://drive.google.com/open?id=0B6ZQYU8DODPCWGVMSUIwb0I1RWc)
+[UML class diagram](https://drive.google.com/open?id=0B6ZQYU8DODPCWGVMSUIwb0I1RWc)
 
 **Some notes** :  
   
