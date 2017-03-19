@@ -2,3 +2,5 @@ FROM https://learning.sit.kmutt.ac.th/uploads/material/file/000/026/252/CSC319_G
 
 ● Present the changes and burndown charts of your Git Project
 ● Changes including creating and moving cards
+
+![](https://github.com/beerfantasy/CSC319-Movie-Sentiment-Analysis/blob/master/UML_v1.jpg)
