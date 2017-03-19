@@ -1,5 +1,3 @@
-![UML Class Diagram](https://github.com/beerfantasy/CSC319-Movie-Sentiment-Analysis/UML_v1.jpg)
-
 ![UML_v1.jpg](https://github.com/beerfantasy/CSC319-Movie-Sentiment-Analysis/blob/master/UML_v1.jpg)
 
 **Some notes** :  
