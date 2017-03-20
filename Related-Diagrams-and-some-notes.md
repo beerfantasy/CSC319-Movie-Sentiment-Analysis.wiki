@@ -30,3 +30,5 @@
 
 # Activity Diagram
 ![](https://github.com/beerfantasy/CSC319-Movie-Sentiment-Analysis/blob/master/Movie_Sentiment_Analysis_Activity.jpg)
+# Use Case Diagram
+![](https://github.com/beerfantasy/CSC319-Movie-Sentiment-Analysis/blob/master/Screen%20Shot%202560-03-20%20at%2010.06.51%20PM.png)
