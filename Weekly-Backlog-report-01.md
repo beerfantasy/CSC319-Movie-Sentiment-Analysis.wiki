@@ -4,7 +4,7 @@ FROM https://learning.sit.kmutt.ac.th/uploads/material/file/000/026/252/CSC319_G
 ● Changes including creating and moving cards
 
 # Burndown Chart
-![BurnDown chart](https://github.com/beerfantasy/CSC319-Movie-Sentiment-Analysis/blob/master/Burndown.jpg)
+![Burndown V2](https://github.com/beerfantasy/CSC319-Movie-Sentiment-Analysis/blob/master/Burndown_V2.jpg)
 
 | Day | Sprint | Date | Add | Done | Remain
 | --- | --- | --- | --- | --- | --- |
