@@ -29,4 +29,4 @@
 \*`Scanner` object may change to other appropriate file reader.
 
 # Activity Diagram
-CSC319-Movie-Sentiment-Analysis/Movie Sentiment Analysis Activity.jpg
+![](CSC319-Movie-Sentiment-Analysis/Movie Sentiment Analysis Activity.jpg)
