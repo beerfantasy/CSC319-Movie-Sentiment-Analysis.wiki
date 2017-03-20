@@ -6,6 +6,7 @@ FROM https://learning.sit.kmutt.ac.th/uploads/material/file/000/026/252/CSC319_G
 # Burndown Chart
 ![BurnDown chart](https://github.com/beerfantasy/CSC319-Movie-Sentiment-Analysis/blob/master/Burndown.jpg)
 
-# Changes
-1. creating 1st draft of UML class diagram
-![](https://github.com/beerfantasy/CSC319-Movie-Sentiment-Analysis/blob/master/UML_v1.jpg)
+| Day | Sprint | Date | Add | Done | Remain
+| --- | --- | --- | --- | --- | --- |
+| 1 | 1 | 20 March 2017 | 5 | 0 | 5 |
+| 2 | 2 | 21 March 2017 | 2 | 2 | 5 |
