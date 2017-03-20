@@ -27,3 +27,6 @@
 ![Sequence Diagram](https://github.com/beerfantasy/CSC319-Movie-Sentiment-Analysis/blob/master/17431561_1429613140433083_2137405445_o.jpg)  
 
 \*`Scanner` object may change to other appropriate file reader.
+
+# Activity Diagram
+CSC319-Movie-Sentiment-Analysis/Movie Sentiment Analysis Activity.jpg
