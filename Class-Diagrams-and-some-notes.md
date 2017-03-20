@@ -21,3 +21,5 @@
 3. `computeHash` is method use to calculate the average score of every `WordEntry`.  
 4. `put` is a method use to insert new `WordEntry` object.  
 5. `getAverage` is a method use to.    
+
+![Sequence Diagram](https://github.com/beerfantasy/CSC319-Movie-Sentiment-Analysis/blob/master/17431561_1429613140433083_2137405445_o.jpg)
