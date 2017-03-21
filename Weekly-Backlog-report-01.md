@@ -5,7 +5,7 @@ FROM https://learning.sit.kmutt.ac.th/uploads/material/file/000/026/252/CSC319_G
 
 **Burndown Chart**  
 
-![Burndown V2](https://github.com/beerfantasy/CSC319-Movie-Sentiment-Analysis/blob/master/Burndown_V2.jpg)
+![Burndown V2](https://github.com/beerfantasy/CSC319-Movie-Sentiment-Analysis/blob/master/BurnDown_V3.jpg)
 
 | Day | Sprint | Date | Add | Done | Remain
 | --- | --- | --- | --- | --- | --- |
