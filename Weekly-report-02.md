@@ -18,3 +18,6 @@ Activity Diagram
 **3. Sarun Chotteratat**  
 UML Class Diagram  
 Sequence Diagram  
+
+
+All the diagrams are finished at the start of the week
