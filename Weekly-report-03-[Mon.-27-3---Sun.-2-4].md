@@ -8,6 +8,7 @@ FROM https://learning.sit.kmutt.ac.th/uploads/material/file/000/026/252/CSC319_G
 **1. Natnaree Weerawatnodom**  
 Week 01 
 - Design Use Case Diagram  
+  
 Week 03
 - Consult for CSC105  
 
@@ -16,6 +17,7 @@ Week 03
 **2. Wongsathorn Phaopongjan**  
 Week 01  
 - Design Activity Diagram  
+  
 Week 03
 - Consult for CSC105      
 
@@ -25,6 +27,7 @@ Week 03
 Week 01  
 - Design UML Class Diagram  
 - Design Sequence Diagram  
+  
 Week 03
 - Consult for CSC105    
 
