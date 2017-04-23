@@ -1,1 +1,3 @@
-Before Songkran
+The freshman start working on implementation section. We sophomore, have consulting with them through Facebook group so that we can help them on their coding of the problem and some issue that they might misunderstand. But from the consult, the freshman understand and working  on the general part and has done almost everything on the given feature from the question.
+
+![](https://github.com/beerfantasy/CSC319-Movie-Sentiment-Analysis/blob/master/burndownW4.jpg)
