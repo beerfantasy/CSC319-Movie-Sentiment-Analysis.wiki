@@ -1,1 +1,1 @@
-After songkran
+The freshman finished the program 's feature that ajarn required. So, after consulting with our freshman group, we start thinking about the new feature for the move review sentiment analysis advised by mentors. 
