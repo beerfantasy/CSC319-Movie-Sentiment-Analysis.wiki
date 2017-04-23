@@ -1,1 +1,1 @@
-The freshman group start working on the code of the program to finish every feature that the question required.
+After we finish designing the diagram for this problem, the freshman group start working on the code of the program to finish every feature that the question required.
