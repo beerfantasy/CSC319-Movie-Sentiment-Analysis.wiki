@@ -1,1 +1,1 @@
-Before Songkran
+The freshman group start working on the code of the program to finish every feature that the question required.
