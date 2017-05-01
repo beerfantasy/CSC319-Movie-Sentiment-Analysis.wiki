@@ -1,1 +1,1 @@
-XXX
+We have not done anything this week cause the freshman group has already done their work
