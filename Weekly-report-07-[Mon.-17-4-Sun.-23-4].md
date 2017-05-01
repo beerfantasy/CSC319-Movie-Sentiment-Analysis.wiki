@@ -1,1 +1,1 @@
-YYY
+The freshman finished their new feature and ready to present their work
